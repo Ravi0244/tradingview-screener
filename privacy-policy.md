@@ -2,10 +2,10 @@ Privacy Policy for TradingView-Screener
 
 TradingView-Screener does not collect, store, or share any personal or sensitive user data.
 
-The extension operates entirely within the user's browser and only reads the currently visible stock ticker on TradingView pages to provide a shortcut to Screener.in.
+All functionality is executed locally within the user's browser. The extension only accesses data necessary to provide its features, such as reading the current stock symbol on TradingView pages.
 
-No data is transmitted to external servers, and no analytics, tracking, or logging is performed.
+No browsing activity is tracked, and no data is transmitted to external servers.
 
-The extension does not use cookies, does not track browsing activity, and does not access any personal information.
+The extension interacts only with explicitly permitted domains, including TradingView, Screener.in, Moneycontrol, and Tickertape, to provide quick access and enhanced functionality.
 
-If you have any questions, contact: teja.ravi244@gmail.com
+If you have any questions, please contact the developer: teja.ravi244@gmail.com
